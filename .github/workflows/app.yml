@@ -1,0 +1,65 @@
+# Baut die Windows-App und stellt sie unter „Releases“ zum Herunterladen bereit.
+# Läuft von allein, sobald eine neue riesenaerger.html hochgeladen wird.
+name: Windows-App bauen
+
+on:
+  push:
+    paths:
+      - riesenaerger.html
+      - version.json
+      - app/**
+      - .github/workflows/app.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: windows-app
+  cancel-in-progress: true
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Dateien holen
+        uses: actions/checkout@v6
+
+      - name: version.json zur Spieldatei passend machen
+        id: spiel
+        run: |
+          node app/bau/version.mjs
+          if [ -n "$(git status --porcelain -- version.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add version.json
+            git commit -m "version.json passt zur neuen Spieldatei"
+            git push
+          fi
+
+      - name: NSIS installieren
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y nsis unzip
+
+      - name: App zusammenlegen
+        working-directory: app/bau
+        run: |
+          npm ci --no-audit --no-fund
+          node bauen.mjs
+
+      - name: Setup packen
+        working-directory: app/bau
+        run: makensis -V2 -DVER=${{ steps.spiel.outputs.version }} setup.nsi
+
+      - name: Unter Releases ablegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.spiel.outputs.version }}
+        run: |
+          if gh release view "v$V" >/dev/null 2>&1; then
+            gh release upload "v$V" app/bau/Riesenaerger-Setup.exe --clobber
+          else
+            gh release create "v$V" app/bau/Riesenaerger-Setup.exe --title "Riesenärger $V" --notes-file app/bau/notizen.md --latest
+          fi
