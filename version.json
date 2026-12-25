@@ -1,12 +1,17 @@
 {
- "version": "1.5.1",
+ "version": "1.6.0",
  "app": "1.3.0",
  "datei": "riesenaerger.html",
- "sha256": "7a0f0d22906b070037b804ea370664880487a53a7c1c31779e2220ae69c72c70",
+ "sha256": "77142a1265539605ae019f52f1d73fb4f62c3c58fb90eced2d70afb2f1378401",
  "neu": [
-  "10 neue Karten, jede mit eigenem Boss, Gebäude und Wetter",
-  "12 neue Riesen",
-  "zwei Modi zum Testen: Arena und „Du bist der Riese“",
-  "überarbeitete Figuren und neue Wurfbewegung"
+  "Duell: beide Teams auf einer großen Map, das Dorf steht in der Mitte. Es geht erst los, wenn alle bereit sind",
+  "4 neue Maps, und Berge und Meer liegen jetzt auf jeder Map anders",
+  "12 neue Gebäude, darunter ein kleiner Vulkan, eine Windmühle, Mauern, Teleporter und ein Drache",
+  "Maschinengewehr, dazu Ausbauwege für Kanone und Bogen",
+  "Dorf ausbauen, Haustiere und Sterne für jede Map",
+  "Regenbogen mit Kobold, Spielautomat, Tornado und Schwarzes Loch",
+  "Piratenschiff und Flugzeug selbst steuern, Aussichtspunkte und Heißluftballon",
+  "Arena mit eigenen Gebäuden, und als Riese läufst du jetzt den Weg entlang",
+  "Neue Menüs: E zum Bauen, I für deine Waffen, Tab zeigt den Schaden"
  ]
 }
