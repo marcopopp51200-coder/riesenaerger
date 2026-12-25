@@ -1,0 +1,5 @@
+app/bau/node_modules/
+app/bau/win/
+app/bau/electron.zip
+app/bau/notizen.md
+*.exe
