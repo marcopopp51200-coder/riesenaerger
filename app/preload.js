@@ -1,0 +1,2 @@
+const {contextBridge,ipcRenderer}=require('electron');
+contextBridge.exposeInMainWorld('riesenApp',{vollbild:()=>ipcRenderer.send('vollbild'),beenden:()=>ipcRenderer.send('beenden'),bereit:()=>ipcRenderer.send('bereit'),version:()=>ipcRenderer.invoke('version'),pruefe:()=>ipcRenderer.invoke('pruefe'),lade:()=>ipcRenderer.invoke('lade'),neustart:()=>ipcRenderer.send('neustart'),seite:()=>ipcRenderer.send('seite')});
