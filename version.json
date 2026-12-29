@@ -1,19 +1,18 @@
 {
- "version": "1.6.2",
+ "version": "1.7.0",
  "app": "1.3.0",
  "datei": "riesenaerger.html",
- "sha256": "80933ba2bc3166296d7e760ac4e8a8397cabe4a10ec7db638a4cd53c6a0eda3f",
+ "sha256": "bbeded49445dd11c0d9f6c4f8546ebc5faad319209ce6997f4dbf726a985f3ef",
  "neu": [
-  "Neue Modelle: alle Riesen und Gebäude überarbeitet, rundere Figuren, Häuser mit Steinen, Brettern und Ziegeln",
-  "Jetpack und eigener Teleporter: zu kaufen bei I unter Waffen",
-  "Waffenrad: Q halten, mit der Maus zeigen, loslassen",
-  "Duell gegen den Computer in drei Stufen. Er baut jetzt selbst und seine Gebäude kämpfen wirklich",
-  "Raketen fliegen im Bogen auf den Riesen, auf den du zielst",
-  "Kanone neu: Wasserstrahl mit Bogen, kurzer heißer Flammenwerfer, zackige Blitze",
-  "Hexe, Storch, Doppeldecker und Flugdrache lassen sich wieder bauen",
-  "Haustiere bleiben hinter dir, fliegende über dir",
-  "Du hörst die Schüsse deiner Freunde, und Gesten siehst du von hinten",
-  "Weniger Feuer im Bild und mehr Nachtwellen auf dunklen Maps",
-  "Auf allen 20 Maps aufgeräumt: nichts hängt mehr in der Luft"
+  "Sterne schalten frei: Erst Entspannt schaffen, dann geht Normal auf, danach Hart und Albtraum",
+  "Neue Maps gehen auf, wenn du auf der Map davor den Stern für Normal hast. Deine alten Sterne zählen mit",
+  "Neue Wege mit Kreuzungen auf Jahrmarkt, Frostbeulental (mit Brücke), Krater Sieben, Kamelhausen, Hochhausen, Funkelgrotte und Goldgrube. Alte Spielstände behalten ihren alten Weg",
+  "Das Fenster Meine Waffen (I) ist neu geordnet, mit Bildern und klaren Elementen",
+  "Haustiere sind wieder zu sehen, links am Bildrand. Umstellen unter I bei Haustier",
+  "Wasserstrahl schwächer: schiebt nur noch ein kurzes Stück und bremst dann",
+  "Flugdrache bleibt über seinem Platz und spuckt Feuer auf den Weg, die Hexe kreist um ihren Platz und wirft Tränke nach unten, der Storch holt jeden Sack aus dem Nest",
+  "Windmühle verlangsamt nur noch, dafür stark. Der Doppeldecker ist raus, das Geld gibt es zurück",
+  "Weniger Feuer und Funken an den Riesen, das Gesicht bleibt frei",
+  "Läuft bei sehr vielen Gebäuden und Riesen deutlich leichter und fängt sich, wenn die Grafik ausfällt"
  ]
 }
