@@ -1,19 +1,24 @@
 {
- "version": "1.7.1",
+ "version": "1.8.4",
  "app": "1.3.0",
  "datei": "riesenaerger.html",
- "sha256": "a97f386eb72dbd456ab599d6753fc72c07f84954012f68ce28fb82c845f83b0c",
+ "sha256": "c4fa3fc10f69991f0ad53990c1d0e0f4afbb175cff7658e8b62ed703b481e73d",
  "neu": [
-  "Alle 20 Maps überarbeitet: neue Häuser, Bäume, Felsen, Startorte und Wahrzeichen, dazu schönere Böden und Wege mit Steinen und Blumen am Rand",
-  "Sterne schalten frei: Erst Entspannt schaffen, dann geht Normal auf, danach Hart und Albtraum",
-  "Neue Maps gehen auf, wenn du auf der Map davor den Stern für Normal hast. Deine alten Sterne zählen mit",
-  "Neue Wege mit Kreuzungen auf Jahrmarkt, Frostbeulental (mit Brücke), Krater Sieben, Kamelhausen, Hochhausen, Funkelgrotte und Goldgrube. Alte Spielstände behalten ihren alten Weg",
-  "Das Fenster Meine Waffen (I) ist neu geordnet, mit Bildern und klaren Elementen",
-  "Haustiere sind wieder zu sehen, links am Bildrand. Umstellen unter I bei Haustier",
-  "Wasserstrahl schwächer: schiebt nur noch ein kurzes Stück und bremst dann",
-  "Flugdrache bleibt über seinem Platz und spuckt Feuer auf den Weg, die Hexe kreist um ihren Platz und wirft Tränke nach unten, der Storch holt jeden Sack aus dem Nest",
-  "Windmühle verlangsamt nur noch, dafür stark. Der Doppeldecker ist raus, das Geld gibt es zurück",
-  "Weniger Feuer und Funken an den Riesen, das Gesicht bleibt frei",
-  "Läuft bei sehr vielen Gebäuden und Riesen deutlich leichter und fängt sich, wenn die Grafik ausfällt"
+  "1.8.4, Grafik-Probe nur auf Klein-Kuckucksheim: Himmel mit Lichtstreuung, Wolken mit Tiefe, hohe Berge mit Schnee und fernen Gipfeln dahinter, richtige Inseln mit Strand und Bäumen, feinere Knete und echte Wellen. Zu schalten im Hauptmenü unter Grafik",
+  "Das Intro ist nur noch ein kurzer, ruhiger Blick auf die Map. Den Flug den Weg entlang gibt es nicht mehr",
+  "1.8.1, Prüfrunde: Der Kameraflug am Anfang steckt nicht mehr in Burg oder Hochhäusern, Hinweise kommen erst danach, du startest an einem freien Platz, und ein paar Texte stimmen jetzt",
+  "Jede Schwierigkeit hat jetzt eine Gebäude-Grenze (Entspannt 46, Normal 36, Hart 28, Albtraum 22). Hart und Albtraum sind deutlich schwerer geworden",
+  "Free Mode ohne Grenzen: geht auf jeder Map auf, auf der du Normal geschafft hast",
+  "Die nächste Map geht schon mit dem Stern für Entspannt auf",
+  "Elemente zählen richtig: Die Schwäche trifft 2,6-fach, ohne Element nur 80 %. Ein Riese trägt höchstens zwei Elemente",
+  "Gebäude schießen nicht mehr durch andere Gebäude. Der Raketenwerfer trifft nichts, was näher als 14 Meter steht",
+  "Jede Map hat einen eigenen Bonus und eine eigene Sonderwelle, dazu ein eigenes Schild am Aussichtspunkt",
+  "Neu: Sicht von hinten mit der Taste O, und ein Kameraflug über die Map bei jedem neuen Spiel",
+  "Das Haustier schwebt jetzt weich hinter dir her und hat ein Bild neben deiner Waffe",
+  "Händler kommt nach jeder 5. Welle und landet bei euch, zu mehreren stimmt ihr ab. Karten gibt es nach jeder 3. Welle, den Spielautomaten nur noch selten",
+  "Tornado fegt quer über die ganze Karte. Neues Gewitter statt Felslawine. Käpt’n Klunker spritzt Wasser, der Weihnachtsmann legt eine Eisspur",
+  "Einsteigen geht ab Stufe 10. Der Bogen bekommt nur ein Element. Fischerhaus, Flugplatz und Heißluftballon sind weg",
+  "Kürzere Texte in den Menüs, Naturkatastrophen stehen jetzt bei den Spezialangriffen",
+  "Behoben: Gebäude waren nach dem Bauen kurz unsichtbar, Wasser flimmerte durch den Boden. Dazu läuft es flüssiger"
  ]
 }
