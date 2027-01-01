@@ -1,9 +1,10 @@
 {
- "version": "1.8.4",
+ "version": "1.8.5",
  "app": "1.3.0",
  "datei": "riesenaerger.html",
- "sha256": "c4fa3fc10f69991f0ad53990c1d0e0f4afbb175cff7658e8b62ed703b481e73d",
+ "sha256": "0558d0975ae136082cc1e28a7b799b52e6f3342b192c9775e5b897d8ad42dd4a",
  "neu": [
+  "1.8.5: Der Raketenwerfer hat jetzt wirklich einen Innenkreis. Innerhalb von 14 Metern trifft er nichts mehr, auch nicht durch die Explosion, und der Kreis ist auf der großen Karte eingezeichnet. Figuren und Gebäude sind wieder glatt",
   "1.8.4, Grafik-Probe nur auf Klein-Kuckucksheim: Himmel mit Lichtstreuung, Wolken mit Tiefe, hohe Berge mit Schnee und fernen Gipfeln dahinter, richtige Inseln mit Strand und Bäumen, feinere Knete und echte Wellen. Zu schalten im Hauptmenü unter Grafik",
   "Das Intro ist nur noch ein kurzer, ruhiger Blick auf die Map. Den Flug den Weg entlang gibt es nicht mehr",
   "1.8.1, Prüfrunde: Der Kameraflug am Anfang steckt nicht mehr in Burg oder Hochhäusern, Hinweise kommen erst danach, du startest an einem freien Platz, und ein paar Texte stimmen jetzt",
